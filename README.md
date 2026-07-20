@@ -40,12 +40,11 @@
   <img src="https://img.shields.io/badge/-TypeScript-C0C0C0?logo=TypeScript&logoColor=3178C6" alt="TypeScript" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-Vue.js-C0C0C0?logo=Vue.js&logoColor=4FC08D" alt="Vue" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-Next.js-000000?logo=Next.js&logoColor=FFF" alt="Next.js" style="display: inline-block;" />&nbsp;
-  <img src="https://img.shields.io/badge/-React.js-000000?logo=React.js&logoColor=FFF" alt="React" style="display: inline-block;" />&nbsp;
-  <img src="https://img.shields.io/badge/-Tailwind CSS-38B280?logo=Tailwind CSS&logoColor=FFF" alt="Tailwind CSS" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-ReactJs-CCDAFB?logo=React&logoColor=FFF" alt="React" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-pnpm-F69220?logo=pnpm&logoColor=FFF" alt="pnpm" style="display: inline-block;" />&nbsp;
 </p>
 
-### DevOps
+##### DevOps
 
 <p>
   <img src="https://img.shields.io/badge/-Git-F05032?logo=Git&logoColor=FFF" alt="Git" style="display: inline-block;" />&nbsp;
@@ -53,12 +52,11 @@
   <img src="https://img.shields.io/badge/-Nginx-009639?logo=Nginx&logoColor=FFF" alt="Nginx" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-Cloudflare-F38020?logo=Cloudflare&logoColor=FFF" alt="Cloudflare" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-AliYun-FF6A00?logo=Alibaba-Cloud&logoColor=FFF" alt="Alibaba Cloud" style="display: inline-block;" />&nbsp;
-  <img src="https://img.shields.io/badge/Tencent Cloud-%2300a3ff?style=flat&logo=data:image/jpeg;base64,AAABAAEAICAAAAEAIACfAwAAFgAAAIlQTkcNChoKAAAADUlIRFIAAAAgAAAAIAgGAAAAc3p69AAAAAlwSFlzAAALEwAACxMBAJqcGAAAA1FJREFUWIXt11toHVUUBuBvJyamFaUtVdtqEjGD9kEFsdKjVCkoKrZSxdRbO3gDxVsEXyyoIBJB6ttBES9UIWIt8YIR8UGtV/AoiNUnNac1UVFKL1IppmlNxoeZ04zJyelUCnnJept1+f9/r7X37JmQJImZtKYZZZ8VgHBU2T3JHNyC1ViOUzKMXfgKA9isHP4+9gJ6kvV4GouOkLkLDyuHl4+NgJ6kBc/j9jrRUYxjTp3YJtytHP5pBF9kD7wwiXwH7kO7cmhTDnPRjvvxcy7vjqy2oTXuQE9yM17LeV7CA8rhwDT5bXgOt+W8sXJ49egF9CStGMLizPOicriroeC0LkjbXxOxE53KYbReeqMR3JAj/xUPHpEcyiHBvVLxP+IHLJsu/bgGUKvysMphpJCAVMSInuTMTExDmzqCSvU8rLXjxCtwggPNBy0aed+C0WeVot8LCehLlmA9LsZ87MN36BeH7+sLqFTnSzfQjdPAHsJTeEIpqn+0+pIWPIYNaJkGZwvuEYc/JwRUqovxCc5qvDTwMdYqRXsmkc/FW7iyAMZPWCkOfwSVasBnWJEFE+nRex2/Yal0U12SA6jiKqVoe0Z+Mt7Dhbmcz/FMRna6tLPrTHT9C1waVKrX4u3MOYbrlaJ3/qM3FfkQNpo4OduUovMz8q04J1exARvFkzZhX7IGb6I581wXVKoDuCZzPKkUPTq1Y4eFrMFm7MVKg10HpCOJsoxx3CkOr0yL0Zf04pHs6d2gUt2DBZmjUyn6ZdriVMQF2GewawwfoCuLHMI6cehvWN+XdGA4e9obVKq1Nh1Uio5vWDwBEkk37Wk58m5xGChYP4pW0nnuz9ytKtV5BYrPxac58hFcfRTk82rk2N+EbbnwTQXIt2JJDQCrxeHDQuRTObY1SV8MNetVqUbqWV+yXHq0Fmaev3C5OGwtTJ2Orjfn2RJUqm3SC6Mzc+7G43hDKdqZFa6QnvOTcjmrxOHrgsSnojvDrS1gGEtrb8KL8JGpXzYjxpq3G+roMt6Ujx2Uzr6ItdbF5TJx+DJ/FyxDP8447BtrHjTc3m6sua0gWREbkp6Yb5h8G6bjuBXdxpoXGuo4e9LK/6/txrfSN+4m8cTHSZj9NZsVMNMC/gWB4voPgkgFXwAAAABJRU5ErkJggg==
-  " alt="Tencent Cloud" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-Debian-D0074E?logo=Debian&logoColor=FFF" alt="Debian" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-Ubuntu-E95420?logo=Ubuntu&logoColor=FFF" alt="Ubuntu" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-openSUSE-73BA25?logo=openSUSE&logoColor=FFF" alt="openSUSE" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-VMware-607078?logo=VMware&logoColor=FFF" alt="VMware" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-1Panel-AADAFB?logo=1Panel&logoColor=FFF" alt="1Panel" style="display: inline-block;" />&nbsp;
 </p>
 
 ##### DevTool
