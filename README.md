@@ -1,61 +1,95 @@
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-# <b>『少女漫画，和情歌的歌词，在我眼里，是那么耀眼夺目。
-# 但是，不管怎样，都不曾降临在我身上。』</b>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-## ➤ 关于我 | ABOUT ME
-
-### 你好，我是 **MoYuanCN（墨缘）**
-
-退役高中生 | 中英双母语 | 日语学习中  
-
-<span style="color:#7F7F7F;">- 涉猎极其广泛，你可能会在任何领域看到我</span>  
-
-**- 技能栈：** JavaScript系 (ECMA, TS, Node, Next等), Go, Python  
-**- 领域：** BitTorrent制种保种, Emby/Jellyfin运维, 资源整理, 摄影, Cosplay, Galgame, FPS, 字幕翻译, 动画搬运  
-<span style="color:#FF3366;"><b>- 绝对的百合豚，百破是不被允许的事物!!!!!!!!!</b></span>  
-**- 现任 Prejudice-Studio 组长**
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-- **个人邮箱：** MoYuanCN@gmail.com  
-- **团队邮箱：** StudioPrejudice@gmail.com  contact@pre-s.com
-- **Telegram：** [@InternetSanctuary](https://t.me/InternetSanctuary) / [@PrejudiceStudio](https://t.me/PrejudiceStudio)
-
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+![topCover](/Liz.png)
 
 <div align="center">
 
-<span style="color:#4CAF6D;"><b>「我喜欢你。」</b></span>  
-<span style="color:#F5B7C7;"><b>「我最喜欢你了。」</b></span>  
-<span style="color:#9AD6E3;"><b>「你终于找到我了。」</b></span>  
-<span style="color:#33CCFF;"><b>「同为莉兹 , 互为青鸟」</b></span>  
-<span style="color:#F0A44B;"><b>「我们家一直都这么吵。」</b></span>  
-<span style="color:#8FB6E8;"><b>「我会记住这趟旅程的。」</b></span>  
-<span style="color:#7A91FF;"><b>「我想成为你重要的回忆。」</b></span>  
-<span style="color:#D12C6A;"><b>「公主，是不会自己行动的。」</b></span>  
-<span style="color:#EDE6D8;"><b>「花开之时，真相便会显现。」</b></span>  
-<span style="color:#C9A36A;"><b>「时间不会停下来等任何人。」</b></span>  
-<span style="color:#E6B7C8;"><b>「这里是只属于女孩子的世界。」</b></span>  
-<span style="color:#3A3F4B;"><b>「服装，是能改变人生的东西。」</b></span>  
-<span style="color:#EDE6D8;"><b>「美丽的事物，总是伴随着罪孽。」</b></span>  
-<span style="color:#6A5ACD;"><b>「选择的瞬间，命运就被决定了。」</b></span>  
-<span style="color:#C6B7E2;"><b>「我只是……想和你一起生活而已。」</b></span>  
-<span style="color:#F2C9A0;"><b>「我们所经历的每一天，都是奇迹。」</b></span>  
-<span style="color:#6EC6C1;"><b>「夏天结束之前，再多留下些什么。」</b></span>  
-<span style="color:#1E3A5F;"><b>「有些地方，不去的话，一定会后悔。」</b></span>  
-<span style="color:#BFD8FF;"><b>「人生，是一场无法重来的单程旅行。」</b></span>  
-<span style="color:#C23A2B;"><b>「人与人之间的相遇，本身就是一种缘分。」</b></span>  
-<span style="color:#A8D8B9;"><b>「你对我的‘喜欢’，跟我对你的‘喜欢’，好像不太一样呢。」</b></span>  
-<span style="color:#F3A1A1;"><b>「所谓的喜欢，就是将枷锁扣在对方身上，却自以为是在温柔地守望。」</b></span>  
-<span style="color:#7A91FF;"><b>「我的一生都活在别人的期待里，直到你闯进来，亲手打碎了我完美的囚笼。」</b></span>  
-<span style="color:#6A4C9C;"><b>「就算你讨厌我也好，就算你恨我也好，只要你能活下去，我就能继续爱你。」</b></span>  
-<span style="color:#81C7D4;"><b>「我希望你的眼睛只看着我，希望你的世界里只有我，这种感情能被称为‘喜欢’吗？」</b></span>  
-<span style="color:#1536b4;"><b>「我感觉到好像有种命～运～在牵引着我和你呢。我想，你应该是为了遇见我而生的。」</b></span>  
-<span style="color:#B0C4DE;"><b>「为了不让你在离开时流泪，我会努力成为那个能笑着送你走的人——哪怕我的心早已支离破碎。」</b></span>  
-<span style="color:#003366;"><b>「我想吃掉你，想把你变成我肉体的一部分。这样一来，你就再也无法离开我，我也再也不会孤独了。」</b></span>  
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# <b>『同为莉兹 , 互为青鸟』</b>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 </div>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- 你好，我是墨缘，不过请在多数时候称呼我为MoYuanCN　　Hi, I am MoYuanCN　　
+- 中英双母语，日语学习中　　Chinese and English both native languages，currently learning Japanese
+- 涉猎极其广泛，你可能会在任何领域看到我，请不要奇怪　　Have a wide range of interests, you may see me in any field so don't be surprised
+- 究极百合以至于已成为百合　　Ultimate Yuri to being Yuri
+- [Prejudice-Studio](https://github.com/Prejudice-Studio) Owner
+
+---
+
+##### Backend
+
+<p>
+  <img src="https://img.shields.io/badge/-Go-DCDCDC?logo=Go&logoColor=00ADD8" alt="Go" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Python-A9A9A9?logo=Python&logoColor=3776AB" alt="Python" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Node.js-D3D3D3?logo=Node.js&logoColor=339933" alt="Node.js" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-PostgreSQL-C0C0C0?logo=PostgreSQL&logoColor=4169E1" alt="PostgreSQL" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-SQLite-003B57?logo=SQLite&logoColor=FFF" alt="SQLite" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Redis-DC382D?logo=Redis&logoColor=FFF" alt="Redis" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-UV-003B57?logo=UV&logoColor=FFF" alt="UV" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-JSON-003B57?logo=JSON&logoColor=FFF" alt="JSON" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-TOML-003B57?logo=TOML&logoColor=FFF" alt="TOML" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-YAML-003B57?logo=YAML&logoColor=FFF" alt="YAML" style="display: inline-block;" />&nbsp;
+</p>
+
+##### Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/-JavaScript-A9A9A9?logo=JavaScript&logoColor=F7DF1E" alt="JavaScript" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-TypeScript-C0C0C0?logo=TypeScript&logoColor=3178C6" alt="TypeScript" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Vue.js-C0C0C0?logo=Vue.js&logoColor=4FC08D" alt="Vue" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Next.js-000000?logo=Next.js&logoColor=FFF" alt="Next.js" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-React.js-000000?logo=React.js&logoColor=FFF" alt="React" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Tailwind CSS-38B280?logo=Tailwind CSS&logoColor=FFF" alt="Tailwind CSS" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-pnpm-F69220?logo=pnpm&logoColor=FFF" alt="pnpm" style="display: inline-block;" />&nbsp;
+</p>
+
+### DevOps
+
+<p>
+  <img src="https://img.shields.io/badge/-Git-F05032?logo=Git&logoColor=FFF" alt="Git" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-GitHub-181717?logo=GitHub&logoColor=FFF" alt="GitHub" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Nginx-009639?logo=Nginx&logoColor=FFF" alt="Nginx" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Cloudflare-F38020?logo=Cloudflare&logoColor=FFF" alt="Cloudflare" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-AliYun-FF6A00?logo=Alibaba-Cloud&logoColor=FFF" alt="Alibaba Cloud" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/Tencent Cloud-%2300a3ff?style=flat&logo=data:image/jpeg;base64,AAABAAEAICAAAAEAIACfAwAAFgAAAIlQTkcNChoKAAAADUlIRFIAAAAgAAAAIAgGAAAAc3p69AAAAAlwSFlzAAALEwAACxMBAJqcGAAAA1FJREFUWIXt11toHVUUBuBvJyamFaUtVdtqEjGD9kEFsdKjVCkoKrZSxdRbO3gDxVsEXyyoIBJB6ttBES9UIWIt8YIR8UGtV/AoiNUnNac1UVFKL1IppmlNxoeZ04zJyelUCnnJept1+f9/r7X37JmQJImZtKYZZZ8VgHBU2T3JHNyC1ViOUzKMXfgKA9isHP4+9gJ6kvV4GouOkLkLDyuHl4+NgJ6kBc/j9jrRUYxjTp3YJtytHP5pBF9kD7wwiXwH7kO7cmhTDnPRjvvxcy7vjqy2oTXuQE9yM17LeV7CA8rhwDT5bXgOt+W8sXJ49egF9CStGMLizPOicriroeC0LkjbXxOxE53KYbReeqMR3JAj/xUPHpEcyiHBvVLxP+IHLJsu/bgGUKvysMphpJCAVMSInuTMTExDmzqCSvU8rLXjxCtwggPNBy0aed+C0WeVot8LCehLlmA9LsZ87MN36BeH7+sLqFTnSzfQjdPAHsJTeEIpqn+0+pIWPIYNaJkGZwvuEYc/JwRUqovxCc5qvDTwMdYqRXsmkc/FW7iyAMZPWCkOfwSVasBnWJEFE+nRex2/Yal0U12SA6jiKqVoe0Z+Mt7Dhbmcz/FMRna6tLPrTHT9C1waVKrX4u3MOYbrlaJ3/qM3FfkQNpo4OduUovMz8q04J1exARvFkzZhX7IGb6I581wXVKoDuCZzPKkUPTq1Y4eFrMFm7MVKg10HpCOJsoxx3CkOr0yL0Zf04pHs6d2gUt2DBZmjUyn6ZdriVMQF2GewawwfoCuLHMI6cehvWN+XdGA4e9obVKq1Nh1Uio5vWDwBEkk37Wk58m5xGChYP4pW0nnuz9ytKtV5BYrPxac58hFcfRTk82rk2N+EbbnwTQXIt2JJDQCrxeHDQuRTObY1SV8MNetVqUbqWV+yXHq0Fmaev3C5OGwtTJ2Orjfn2RJUqm3SC6Mzc+7G43hDKdqZFa6QnvOTcjmrxOHrgsSnojvDrS1gGEtrb8KL8JGpXzYjxpq3G+roMt6Ujx2Uzr6ItdbF5TJx+DJ/FyxDP8447BtrHjTc3m6sua0gWREbkp6Yb5h8G6bjuBXdxpoXGuo4e9LK/6/txrfSN+4m8cTHSZj9NZsVMNMC/gWB4voPgkgFXwAAAABJRU5ErkJggg==
+  " alt="Tencent Cloud" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Debian-D0074E?logo=Debian&logoColor=FFF" alt="Debian" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-Ubuntu-E95420?logo=Ubuntu&logoColor=FFF" alt="Ubuntu" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-openSUSE-73BA25?logo=openSUSE&logoColor=FFF" alt="openSUSE" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-VMware-607078?logo=VMware&logoColor=FFF" alt="VMware" style="display: inline-block;" />&nbsp;
+</p>
+
+##### DevTool
+
+<p>
+  <img src="https://img.shields.io/badge/-Visual%20Studio%20Code-007ACC?logo=visual-studio-code&logoColor=FFF" alt="VS Code" style="display: inline-block;" />&nbsp;
+</p>
+
+---
+
+### 联系方式 Contact
+
+- **!! 不接受任何中国大陆的联系方式 !!**
+- **邮箱 Email：** [MoYuanCN@gmail.com](mailto:MoYuanCN@gmail.com)
+- **Telegram Channel：** [@InternetSanctuary](https://t.me/InternetSanctuary)
+
+---
+
+<div align="center">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=MoYuanCN&theme=nord&hide_border=true" width="90%" />
+</div>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<div align="center">
+
+### **「与她相伴的那个夏天，是最初也是最后的开始。」**
+### **「少女漫画，和情歌的歌词，在我眼里，是那么耀眼夺目。但是，不管怎样，都不曾降临在我身上。」**
+
+</div>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
