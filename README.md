@@ -54,7 +54,7 @@
   <img src="https://img.shields.io/badge/-AliYun-FF6A00?logo=Alibaba-Cloud&logoColor=FFF" alt="Alibaba Cloud" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-Debian-D0074E?logo=Debian&logoColor=FFF" alt="Debian" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-Ubuntu-E95420?logo=Ubuntu&logoColor=FFF" alt="Ubuntu" style="display: inline-block;" />&nbsp;
-  <img src="https://img.shields.io/badge/-openSUSE-73BA25?logo=openSUSE&logoColor=FFF" alt="openSUSE" style="display: inline-block;" />&nbsp;
+  <img src="https://img.shields.io/badge/-OpenSUSE-73BA25?logo=openSUSE&logoColor=FFF" alt="openSUSE" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-VMware-607078?logo=VMware&logoColor=FFF" alt="VMware" style="display: inline-block;" />&nbsp;
   <img src="https://img.shields.io/badge/-1Panel-AADAFB?logo=1Panel&logoColor=FFF" alt="1Panel" style="display: inline-block;" />&nbsp;
 </p>
@@ -72,12 +72,6 @@
 - **!! 不接受任何中国大陆的联系方式 !!**
 - **邮箱 Email：** [MoYuanCN@gmail.com](mailto:MoYuanCN@gmail.com)
 - **Telegram Channel：** [@InternetSanctuary](https://t.me/InternetSanctuary)
-
----
-
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=MoYuanCN&theme=nord&hide_border=true" width="90%" />
-</div>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
